@@ -1,0 +1,15 @@
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+dajiang\queue.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+dajiang\queue.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+dajiang\queue.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+dajiang\queue.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+dajiang\queue.o: ../Core/Inc/FreeRTOSConfig.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+dajiang\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

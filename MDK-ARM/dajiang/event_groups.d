@@ -1,0 +1,15 @@
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+dajiang\event_groups.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+dajiang\event_groups.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+dajiang\event_groups.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+dajiang\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+dajiang\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h

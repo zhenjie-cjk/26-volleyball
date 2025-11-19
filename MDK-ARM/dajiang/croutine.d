@@ -1,0 +1,14 @@
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+dajiang\croutine.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+dajiang\croutine.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+dajiang\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+dajiang\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

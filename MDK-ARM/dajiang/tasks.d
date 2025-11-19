@@ -1,0 +1,16 @@
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+dajiang\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+dajiang\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+dajiang\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+dajiang\tasks.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+dajiang\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+dajiang\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

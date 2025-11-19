@@ -1,0 +1,13 @@
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+dajiang\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+dajiang\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+dajiang\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+dajiang\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+dajiang\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
